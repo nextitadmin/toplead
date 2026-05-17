@@ -138,12 +138,12 @@ const kpis = ref([
 ]);
 
 const services = [
-  { icon: "📊", title: "Professional Services" },
-  { icon: "🎓", title: "Learning Services" },
-  { icon: "☁️", title: "Cloud & Enterprise Services" },
-  { icon: "🤖", title: "RPA Services" },
-  { icon: "🔍", title: "Digital Forensics" },
-  { icon: "📄", title: "Open Source Deployment" }
+  { icon: "", title: "Professional Services" },
+  { icon: "", title: "Learning Services" },
+  { icon: "", title: "Cloud & Enterprise Services" },
+  { icon: "", title: "RPA Services" },
+  { icon: "", title: "Digital Forensics" },
+  { icon: "", title: "Open Source Deployment" }
 ];
 
 /* KPI ANIMATION */
